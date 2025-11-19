@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Link } from '@/lib/navigation';
 import { useTranslations } from 'next-intl';
 import { Menu, X } from 'lucide-react';
+import Image from 'next/image';
 import { Button } from '../ui/Button';
 import LanguageSwitcher from './LanguageSwitcher';
 
@@ -23,8 +24,16 @@ export default function Header() {
     <header className="sticky top-0 z-50 w-full border-b border-border-light bg-surface/80 backdrop-blur-md">
       <div className="container mx-auto px-4 md:px-6 h-16 flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="font-bold text-xl md:text-2xl text-primary flex items-center gap-2">
-           <span>Anna David</span>
+        <Link href="/" className="flex items-center gap-2">
+          <div className="relative w-40 h-12">
+            <Image
+              src="/images/ANNADAVIDLOGO.png"
+              alt="Hana David English Teacher"
+              fill
+              className="object-contain"
+              priority
+            />
+          </div>
         </Link>
 
         {/* Desktop Nav */}

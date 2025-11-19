@@ -1,6 +1,6 @@
-# Anna David - English Teacher Website
+# Hana David - English Teacher Website
 
-Professional bilingual (English/Hebrew) website for Anna David, an English teacher specializing in 1-on-1 virtual lessons.
+Professional bilingual (English/Hebrew) website for Hana David, an English teacher specializing in 1-on-1 virtual lessons.
 
 ## Features
 

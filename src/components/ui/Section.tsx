@@ -10,7 +10,7 @@ const Section = forwardRef<HTMLElement, SectionProps>(
     return (
       <section
         ref={ref}
-        className={cn('py-12 md:py-20', className)}
+        className={cn('py-20 md:py-32', className)}
         {...props}
       >
         {container ? (

@@ -11,13 +11,16 @@ interface IconCardProps {
 
 export function IconCard({ icon: Icon, title, description, className }: IconCardProps) {
   return (
-    <Card className={cn('flex flex-col items-start gap-4 transition-shadow hover:shadow-md h-full', className)}>
-      <div className="p-3 rounded-lg bg-accent-tertiary text-accent-primary">
-        <Icon className="w-6 h-6" />
+    <Card className={cn(
+      'flex flex-col items-start gap-6 p-8 transition-all duration-300 hover:shadow-xl hover:-translate-y-2 h-full rounded-2xl',
+      className
+    )}>
+      <div className="p-4 rounded-xl bg-accent-tertiary text-accent-primary transition-transform duration-300 group-hover:scale-110">
+        <Icon className="w-8 h-8" />
       </div>
-      <div>
-        <h3 className="font-bold text-lg mb-2">{title}</h3>
-        <p className="text-secondary leading-relaxed">{description}</p>
+      <div className="space-y-3">
+        <h3 className="font-bold text-xl leading-tight">{title}</h3>
+        <p className="text-secondary leading-relaxed text-base">{description}</p>
       </div>
     </Card>
   );

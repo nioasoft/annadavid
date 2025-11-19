@@ -1,13 +1,13 @@
-import {getRequestConfig} from 'next-intl/server';
-import {routing} from './navigation';
-import {notFound} from 'next/navigation';
+import { getRequestConfig } from 'next-intl/server';
 
-export default getRequestConfig(async ({requestLocale}) => {
+const locales = ['en', 'he'];
+
+export default getRequestConfig(async ({ requestLocale }) => {
   let locale = await requestLocale;
 
-  // If no locale is provided, or it's invalid, use default
-  if (!locale || !routing.locales.includes(locale as any)) {
-    locale = routing.defaultLocale;
+  // Validate that the incoming `locale` parameter is valid
+  if (!locale || !locales.includes(locale)) {
+    locale = 'en';
   }
 
   return {

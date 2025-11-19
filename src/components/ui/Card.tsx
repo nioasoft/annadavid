@@ -6,7 +6,8 @@ const Card = forwardRef<HTMLDivElement, HTMLAttributes<HTMLDivElement>>(
     <div
       ref={ref}
       className={cn(
-        'rounded-xl border border-border-light bg-surface text-primary shadow-sm p-6',
+        'rounded-2xl border border-border-light bg-surface text-primary shadow-sm',
+        'transition-all duration-300',
         className
       )}
       {...props}

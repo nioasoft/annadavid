@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const heebo = Heebo({ subsets: ["hebrew"], variable: "--font-heebo" });
 
 export const metadata = {
-  title: "Anna David | English Teacher",
+  title: "Hana David | English Teacher",
   description: "Personalized English Learning",
 };
 
