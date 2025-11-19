@@ -1,0 +1,185 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "process": "Process",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Personalized English Learning, Just For You",
+      "subtitle": "Master English with one-on-one virtual lessons designed around your goals, schedule, and learning style. CELTA-certified instruction that makes learning engaging and effective.",
+      "cta_primary": "Schedule Free Consultation",
+      "cta_secondary": "Learn My Approach"
+    },
+    "value_props": {
+      "personalized": {
+        "title": "1-on-1 Personalized Learning",
+        "description": "Every lesson is designed specifically for you. I create a custom curriculum based on your goals, interests, and learning style—no generic textbooks, just materials that matter to you."
+      },
+      "virtual": {
+        "title": "Virtual Convenience",
+        "description": "Learn from anywhere with flexible scheduling. All you need is an internet connection and a device. No commute, no fixed location—just effective learning that fits your life."
+      },
+      "real_world": {
+        "title": "Real-World English",
+        "description": "Focus on practical, everyday English you'll actually use. Whether it's for work, travel, or daily conversations, you'll learn skills that make an immediate difference in your life."
+      }
+    },
+    "target_audiences": {
+      "business": {
+        "title": "Business Professionals",
+        "description": "Excel in your career with professional English skills. Master presentations, email writing, meetings, and negotiations."
+      },
+      "travel": {
+        "title": "Travel Enthusiasts",
+        "description": "Travel with confidence. Learn conversational English for navigating airports, booking hotels, and connecting with people."
+      },
+      "test_prep": {
+        "title": "Test Preparation",
+        "description": "Ace your psychometric exam with targeted English instruction. Build reading comprehension and test-taking strategies."
+      },
+      "general": {
+        "title": "General Improvement",
+        "description": "Strengthen your overall English skills. Improve grammar, expand vocabulary, and boost speaking confidence."
+      }
+    },
+    "cta_section": {
+      "title": "Ready to Start Your English Journey?",
+      "description": "Let's talk about your goals and create a learning plan that works for you. Schedule a free 20-minute consultation—no commitment required.",
+      "button": "Schedule Free Consultation"
+    }
+  },
+  "about": {
+    "header": {
+      "title": "About Anna",
+      "subtitle": "Your Guide to Confident English"
+    },
+    "story": {
+      "p1": "I'm Anna David, and I bring a lifelong passion for languages and teaching to every lesson.",
+      "p2": "Born and raised in the United States, I developed a deep love for reading and languages from an early age. I studied history, foreign languages, and creative writing at the University of Memphis.",
+      "p3": "After making aliyah to Israel in 2019, I pursued my dream of becoming a professional English teacher. In January 2025, I completed the prestigious CELTA certification, mentoring with experienced EFL teachers.",
+      "p4": "Now, I'm dedicated to helping you achieve your English goals through personalized, one-on-one instruction."
+    },
+    "qualifications": {
+      "title": "Qualifications",
+      "items": [
+        "CELTA Certified (2025)",
+        "BA in History & Languages, University of Memphis",
+        "Native English Speaker (US)",
+        "5+ years teaching experience"
+      ]
+    },
+    "philosophy": {
+      "title": "Teaching Philosophy",
+      "content": "Every student is unique. I don't believe in one-size-fits-all teaching. Instead, I create a completely personalized learning experience using materials relevant to your life and interests."
+    }
+  },
+  "services": {
+    "header": {
+      "title": "How I Can Help",
+      "subtitle": "Tailored English Instruction for Your Goals"
+    },
+    "items": {
+      "business": {
+        "title": "Business English",
+        "description": "Write clear emails, deliver presentations, and negotiate confidently.",
+        "ideal_for": "Professionals, managers, entrepreneurs"
+      },
+      "travel": {
+        "title": "Travel English",
+        "description": "Conversational skills for booking, dining, and navigating abroad.",
+        "ideal_for": "Travelers planning international trips"
+      },
+      "test_prep": {
+        "title": "Test Preparation",
+        "description": "Reading comprehension, academic vocabulary, and test strategies.",
+        "ideal_for": "Students preparing for university entrance"
+      },
+      "general": {
+        "title": "General English",
+        "description": "Grammar, vocabulary, fluency, and writing skills.",
+        "ideal_for": "Anyone wanting to strengthen their English"
+      }
+    },
+    "features": {
+      "title": "What Makes My Approach Different",
+      "items": [
+        "100% Personalized Curriculum",
+        "Flexible Virtual Scheduling",
+        "Real-World Materials",
+        "Ongoing Progress Tracking",
+        "Supportive Environment"
+      ]
+    }
+  },
+  "process": {
+    "header": {
+      "title": "How We'll Work Together",
+      "subtitle": "A Clear Path to English Confidence"
+    },
+    "steps": {
+      "1": {
+        "title": "Free Consultation",
+        "description": "20-30 minute video call to discuss your goals."
+      },
+      "2": {
+        "title": "Level Assessment",
+        "description": "Evaluate your current level and learning style."
+      },
+      "3": {
+        "title": "Custom Learning Plan",
+        "description": "Design a curriculum and schedule just for you."
+      },
+      "4": {
+        "title": "Begin Learning",
+        "description": "Weekly interactive virtual lessons."
+      },
+      "5": {
+        "title": "Track Progress",
+        "description": "Regular feedback and plan adjustments."
+      }
+    },
+    "expectations": {
+      "title": "My Expectations from Students",
+      "intro": "Learning a language is a partnership. To get the most from our lessons, I ask that you:",
+      "items": [
+        "Come prepared and ready to engage",
+        "Complete practice exercises between lessons",
+        "Be patient with yourself",
+        "Communicate openly about what's working",
+        "Practice English outside of our lessons"
+      ]
+    }
+  },
+  "contact": {
+    "header": {
+      "title": "Let's Start Your English Journey",
+      "subtitle": "Schedule a free consultation today"
+    },
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "language": "Preferred Language",
+      "message": "Message",
+      "message_placeholder": "Tell me about your English goals...",
+      "submit": "Send Message",
+      "success": "Message sent successfully!",
+      "error": "Something went wrong. Please try again."
+    },
+    "alternative": {
+      "title": "Prefer to Talk First?",
+      "description": "Schedule a free 20-minute video call.",
+      "direct": "Or Contact Me Directly"
+    }
+  },
+  "footer": {
+    "rights": "© 2025 Anna David English Teacher. All rights reserved."
+  },
+  "metadata": {
+    "title": "Anna David | English Teacher - Personalized 1-on-1 Lessons",
+    "description": "CELTA-certified English teacher offering personalized virtual lessons for business professionals, travelers, and test preparation."
+  }
+}
